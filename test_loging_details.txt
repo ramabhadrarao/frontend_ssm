@@ -1,0 +1,5 @@
+🔑 LOGIN CREDENTIALS:
+=====================================
+🔐 ADMIN details  ACCESS:
+ADMIN_EMAIL=admin@ssmtechnologies.co.in
+ADMIN_PASSWORD=RXk0!J@Klm3EP6LgcGX^
